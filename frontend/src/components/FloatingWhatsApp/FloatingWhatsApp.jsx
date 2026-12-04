@@ -12,7 +12,7 @@ const FloatingWhatsApp = () => {
 ${message ? `\n\nMessage: ${message}` : ''}`;
         
         const encodedMessage = encodeURIComponent(whatsappMessage);
-        const whatsappNumber = '231776005247';
+        const whatsappNumber = '231775121332';
         const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodedMessage}`;
         
         window.open(whatsappUrl, '_blank');
